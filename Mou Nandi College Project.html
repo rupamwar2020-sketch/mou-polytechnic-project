@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SRM Polytechnic - Mou Nandi</title>
+    <style>
+        :root {
+            --primary-dark: #002366;
+            --accent-red: #cc0000;
+            --gold: #ffcc00;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            margin: 0; 
+            background: #f0f2f5; 
+        }
+
+        /* Navigation Bar */
+        nav { 
+            background: var(--primary-dark); 
+            padding: 15px; 
+            display: flex; 
+            justify-content: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 20px; 
+            font-weight: bold; 
+            letter-spacing: 1px;
+            transition: 0.3s; 
+        }
+        nav a:hover { color: var(--gold); }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(0, 35, 102, 0.8), rgba(0, 35, 102, 0.8)), 
+                        url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1200&q=80'); 
+            background-size: cover; 
+            background-position: center;
+            height: 480px; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center;
+            border-bottom: 8px solid var(--gold);
+        }
+
+        .college-title {
+            font-family: 'Playfair Display', serif;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: var(--gold);
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.7);
+            line-height: 1.2;
+        }
+
+        .hero h1 { font-size: 52px; margin: 0; }
+        .hero h2 { font-size: 42px; margin: 0; font-weight: bold; }
+
+        .tagline {
+            font-size: 16px;
+            margin-top: 25px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: white;
+            border-top: 1px solid rgba(255, 255, 255, 0.3);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 8px 30px;
+        }
+
+        /* Container Styling */
+        .container { 
+            max-width: 900px; 
+            margin: -60px auto 40px; 
+            padding: 60px; 
+            background: white; 
+            border-radius: 20px; 
+            box-shadow: 0 30px 60px rgba(0,0,0,0.2); 
+            border-top: 8px solid var(--primary-dark);
+        }
+
+        .container h3 {
+            color: var(--primary-dark);
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 45px;
+            font-family: 'Playfair Display', serif;
+            letter-spacing: 1px;
+            position: relative;
+        }
+
+        /* Boro Underline Style */
+        .container h3::after {
+            content: '';
+            width: 150px; /* Underline boro kora holo */
+            height: 5px;  /* Ektu mota kora holo */
+            background: var(--accent-red);
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 2px;
+        }
+
+        .lead-text {
+            font-size: 20px;
+            color: var(--primary-dark);
+            font-weight: 600;
+            line-height: 1.6;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .main-content {
+            font-size: 17px;
+            color: #444;
+            text-align: justify;
+            line-height: 2;
+        }
+
+        .main-content::first-letter {
+            float: left;
+            font-size: 65px;
+            line-height: 50px;
+            padding-top: 4px;
+            padding-right: 12px;
+            padding-left: 3px;
+            font-family: 'Playfair Display', serif;
+            color: var(--accent-red);
+            font-weight: bold;
+        }
+
+        .highlight-bar {
+            background: #f8f9fa;
+            border-left: 6px solid var(--gold);
+            padding: 20px;
+            margin: 35px 0;
+            font-weight: 500;
+            color: #333;
+            box-shadow: 2px 2px 12px rgba(0,0,0,0.06);
+        }
+
+        footer { 
+            text-align: center; 
+            padding: 40px; 
+            background: var(--primary-dark); 
+            color: white; 
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Mou Nandi College Project.html">HOME</a>
+        <a href="departments.html">DEPARTMENTS</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="hero">
+        <div class="college-title">
+            <h1>Sir Rajendranath Mukherjee</h1>
+            <h2>Government Polytechnic</h2>
+        </div>
+        <p class="tagline">ENGINEERING THE FUTURE</p>
+    </div>
+
+    <div class="container">
+        <h3>Institutional Profile & Academic Vision</h3>
+        
+        <p class="lead-text">
+            Nurturing <strong>technical brilliance</strong> and fostering <strong>industry-ready professionals</strong> for a global tomorrow.
+        </p>
+
+        <div class="main-content">
+            <strong>Sir Rajendranath Mukherjee Government Polytechnic</strong> stands as a beacon of <strong>technical education</strong> in West Bengal, committed to nurturing excellence and innovation. Our institution provides a robust platform where <strong>academic rigor</strong> meets <strong>practical industrial expertise</strong>. We take immense pride in our <strong>state-of-the-art laboratories</strong> and a curriculum meticulously designed to bridge the gap between classroom learning and <strong>real-world application</strong>.
+            <br><br>
+            By integrating <strong>modern pedagogical methods</strong> with traditional engineering values, we ensure that our students are not just degree holders, but <strong>innovators</strong> capable of solving complex technical challenges. Our focus remains steadfast on developing <strong>technical prowess</strong> alongside <strong>professional integrity</strong>.
+        </div>
+
+        <div class="highlight-bar">
+            <strong>Our Mission:</strong> To empower students through <strong>value-based technical education</strong>, hands-on <strong>workshop experience</strong>, and a vision to lead the engineering landscape with <strong>creativity and discipline</strong>.
+        </div>
+
+        <p class="main-content">
+            This digital portal serves as a gateway to our various <strong>academic departments</strong>, our mission, and the legacy of <strong>engineering excellence</strong> we continue to build. Join us as we <strong>ignite minds</strong> and empower the future leaders of the engineering world.
+        </p>
+    </div>
+
+    <footer>
+        2026 Mou Nandi | Sir Rajendranath Mukherjee Govt. Polytechnic | Student Portfolio
+    </footer>
+
+</body>
+</html>

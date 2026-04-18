@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Departments - SRM Polytechnic</title>
+    <style>
+        :root {
+            --primary-blue: #002366;
+            --accent-red: #cc0000;
+            --gold: #ffcc00;
+            --bg-color: #f0f2f5;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Tahoma, sans-serif; 
+            margin: 0; 
+            background: var(--bg-color); 
+        }
+
+        /* Navigation - Matching other pages */
+        nav { 
+            background: var(--primary-blue); 
+            padding: 15px; 
+            display: flex; 
+            justify-content: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 20px; 
+            font-weight: bold; 
+            transition: 0.3s; 
+            letter-spacing: 1px;
+        }
+        nav a:hover { color: var(--gold); }
+
+        /* Container Styling */
+        .container { 
+            max-width: 1000px; 
+            margin: 60px auto; 
+            padding: 40px; 
+            background: white; 
+            border-radius: 15px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1); 
+            border-top: 6px solid var(--primary-blue);
+        }
+
+        h2 { 
+            color: var(--primary-blue); 
+            margin-bottom: 30px; 
+            font-size: 28px;
+            border-left: 5px solid var(--accent-red);
+            padding-left: 15px;
+        }
+
+        /* Table Styling - Clean White Background */
+        table { 
+            width: 100%; 
+            border-collapse: collapse; 
+            margin-top: 10px; 
+            overflow: hidden;
+            border-radius: 8px;
+            background-color: white;
+        }
+        
+        th, td { 
+            padding: 18px; 
+            border: 1px solid #eef2f3; 
+            text-align: left;
+            vertical-align: middle; /* Lekha middle-e thakar jonno */
+        }
+
+        th { 
+            background: var(--primary-blue); 
+            color: white; 
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        /* Removed Blue Tint/Shade from here */
+        tr:nth-child(even) { background-color: white; }
+        tr:hover { background-color: white; }
+
+        /* Action Button */
+        .btn { 
+            background: var(--accent-red); 
+            color: white; 
+            padding: 8px 18px; 
+            text-decoration: none; 
+            border-radius: 25px; 
+            font-size: 12px; 
+            font-weight: bold;
+            display: inline-block;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(204, 0, 0, 0.2);
+        }
+        .btn:hover { 
+            background: var(--primary-blue); 
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 35, 102, 0.3);
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #666;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Mou Nandi College Project.html">HOME</a>
+        <a href="departments.html">DEPARTMENTS</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="container">
+        <h2>Academic Departments</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>SL No.</th>
+                    <th>Department Name</th>
+                    <th>Action</th>
+                    <th>Short Note</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>01</td>
+                    <td><strong>Electrical Engineering</strong></td>
+                    <td><a href="electrical.html" class="btn">VIEW DETAILS</a></td>
+                    <td>Power, Machines & Industrial Electronics.</td>
+                </tr>
+                <tr>
+                    <td>02</td>
+                    <td><strong>Computer Science (CST)</strong></td>
+                    <td><a href="cst.html" class="btn">VIEW DETAILS</a></td>
+                    <td>Software Development, Coding & Networking.</td>
+                </tr>
+                <tr>
+                    <td>03</td>
+                    <td><strong>Renewable Energy</strong></td>
+                    <td><a href="renewable.html" class="btn">VIEW DETAILS</a></td>
+                    <td>Sustainable Energy & Green Power Systems.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        SRM Government Polytechnic | Department Overview 2026
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Mou Nandi</title>
+    <style>
+        :root {
+            --primary: #002366;
+            --accent: #cc0000;
+            --gold: #ffcc00;
+            --bg: #f8f9fa;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Roboto, sans-serif; 
+            margin: 0; 
+            background: var(--bg); 
+            color: #333;
+        }
+
+        /* Navigation Bar */
+        nav { 
+            background: var(--primary); 
+            padding: 15px; 
+            display: flex; 
+            justify-content: center; 
+            position: sticky; 
+            top: 0; 
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+        nav a { 
+            color: white; 
+            text-decoration: none; 
+            margin: 0 20px; 
+            font-weight: bold; 
+            transition: 0.3s; 
+        }
+        nav a:hover { color: var(--gold); }
+
+        .banner {
+            background: linear-gradient(135deg, #002366 0%, #0044cc 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .container { 
+            max-width: 900px; 
+            margin: -40px auto 50px; 
+            padding: 50px; 
+            background: white; 
+            border-radius: 20px; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1); 
+            /* Nil Shade add kora holo niche */
+            border-top: 6px solid var(--primary);
+        }
+
+        /* Centered Header */
+        .profile-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .profile-header h1 { 
+            color: var(--primary); 
+            margin: 0; 
+            font-size: 38px; 
+            font-family: 'Georgia', serif;
+        }
+
+        .dept-title { 
+            color: var(--accent); 
+            font-weight: 700; 
+            font-size: 1.3em; 
+            text-transform: uppercase; 
+            letter-spacing: 2px;
+            margin: 10px 0;
+            display: block;
+        }
+
+        /* 1st Year Badge */
+        .student-year {
+            background: var(--primary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .college-name {
+            color: #666;
+            font-size: 16px;
+            font-weight: 500;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 20px;
+            display: block;
+        }
+
+        h3 { 
+            color: var(--primary); 
+            margin-top: 35px; 
+            border-left: 5px solid var(--accent); 
+            padding-left: 15px; 
+        }
+
+        p { line-height: 1.9; text-align: justify; font-size: 16px; color: #444; }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+        .skill-item {
+            background: #fff;
+            padding: 8px 18px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+            border: 2px solid #e1e8f0;
+        }
+
+        footer { text-align: center; padding: 30px; background: var(--primary); color: white; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="Mou Nandi College Project.html">HOME</a>
+        <a href="departments.html">DEPARTMENTS</a>
+        <a href="about.html">ABOUT ME</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+    <div class="banner">
+        <h1 style="margin:0; font-size: 35px; letter-spacing: 2px;">STUDENT PROFILE</h1>
+    </div>
+
+    <div class="container">
+        <div class="profile-header">
+            <h1>Mou Nandi</h1>
+            <span class="dept-title">Diploma in Electrical Engineering</span>
+            <span class="student-year">1ST YEAR STUDENT</span>
+            <span class="college-name">Sir Rajendranath Mukherjee Government Polytechnic</span>
+        </div>
+
+        <h3>Professional Summary</h3>
+        <p>
+            My name is <strong>Mou Nandi</strong>, and I am a dedicated student at <strong>Sir Rajendranath Mukherjee Government Polytechnic</strong>. 
+            Currently, I am pursuing my <strong>Diploma in Electrical Engineering</strong>. My academic journey is fueled by an intense passion 
+            for <strong>technological advancements</strong> and the fundamental principles of <strong>electrical energy</strong>. 
+            I am committed to mastering <strong>innovative solutions</strong> that can solve modern industrial challenges.
+        </p>
+
+        <h3>Core Technical Competencies</h3>
+        <div class="skills-container">
+            <span class="skill-item">Electrical Machines</span>
+            <span class="skill-item">Power System Analysis</span>
+            <span class="skill-item">Circuit Theory</span>
+            <span class="skill-item">Renewable Energy</span>
+            <span class="skill-item">Digital Electronics</span>
+            <span class="skill-item">Industrial Automation</span>
+            <span class="skill-item">Technical Documentation</span>
+        </div>
+
+        <h3>Academic Interests & Focus</h3>
+        <p>
+            Throughout my curriculum, I have developed a specialized interest in <strong>Transformers</strong>, <strong>AC/DC Rotating Machines</strong>, 
+            and <strong>High Voltage Engineering</strong>. I find great satisfaction in performing <strong>experimental analysis</strong> in the 
+            electrical laboratory to verify theoretical concepts. I am also actively exploring the potential of <strong>Solar Photovoltaic Systems</strong> 
+            and the infrastructure required for <strong>Electric Vehicles (EV)</strong>.
+        </p>
+
+        <h3>Vision for the Future</h3>
+        <p>
+            My goal is to evolve into a <strong>proficient electrical engineer</strong> capable of contributing to the 
+            <strong>sustainable power grid</strong> of the future. I believe in continuous learning and aim to refine my 
+            <strong>practical expertise</strong> to serve the <strong>engineering industry</strong> with integrity and 
+            <strong>technical excellence</strong>.
+        </p>
+    </div>
+
+    <footer>
+        2026 Mou Nandi | SRM Govt. Polytechnic | Technical Portfolio
+    </footer>
+
+</body>
+</html>
